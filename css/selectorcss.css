@@ -1,0 +1,39 @@
+#abc{
+    color:red;
+    font-size:30px;
+    background-color: cornflowerblue;
+    width:fit-content;
+    height:fit-content;
+}
+.select{
+    color:green;
+    font-size:30px;
+    background-color: yellow;
+    width:fit-content;
+    height:fit-content;
+}
+h1.select{
+    color:blue;
+    font-size:30px;
+    background-color: orange;
+    width:fit-content;
+    height:fit-content;
+}
+li>p{
+    color:rgb(98, 255, 0);
+    font-size:30px;
+    width:fit-content;
+    height:fit-content;
+}
+ul a{
+    color:rgba(28, 119, 171, 0.952);
+    font-size:30px;
+    width:fit-content;
+    height:fit-content;
+}
+#ab{
+    color:rgb(255, 0, 0);
+    font-size:30px;
+    width:fit-content;
+    height:fit-content;
+}
